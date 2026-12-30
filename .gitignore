@@ -1,0 +1,11 @@
+/work/
+/*.zip
+/答辩提纲_个人准备.md
+/recheck/
+/retrain/
+/rerun/
+__pycache__/
+*.pyc
+~$*
+.env
+.venv/

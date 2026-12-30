@@ -1,0 +1,113 @@
+{
+  "url": "https://www.kaggle.com/api/v1/datasets/download/edmos07/tennesseeeastmanprocessrieth-et-al-2017-parquet",
+  "doi": "10.7910/DVN/6C3JR1",
+  "sha256": "1bc9cbdba4b74d7a8a80e42e19ac87ee8555736979eb9b76404f6ad1d5332abd",
+  "tables": {
+    "TEP_FaultFree_Training.parquet": [
+      250000,
+      "628a29e63abce2cf710db7edad33f28b71258728de25dd9b0ef0a52039d7fba8"
+    ],
+    "TEP_Faulty_Training.parquet": [
+      5000000,
+      "13c184ae737f0b5a7c11b4b614333732d12cba3d295955513892fef48e1df885"
+    ],
+    "TEP_FaultFree_Testing.parquet": [
+      480000,
+      "47469c4e38b990e76b827f881cab3ef9ea77e907aa0ca118cd543164c03f174a"
+    ],
+    "TEP_Faulty_Testing.parquet": [
+      9600000,
+      "2f1cb7a79fb6eafe37c6319d5256cc7b26611cf7d3acae87aa13bdf9082104ca"
+    ]
+  },
+  "channels": [
+    "xmeas_1",
+    "xmeas_2",
+    "xmeas_3",
+    "xmeas_4",
+    "xmeas_5",
+    "xmeas_6",
+    "xmeas_7",
+    "xmeas_8",
+    "xmeas_9",
+    "xmeas_10",
+    "xmeas_11",
+    "xmeas_12",
+    "xmeas_13",
+    "xmeas_14",
+    "xmeas_15",
+    "xmeas_16",
+    "xmeas_17",
+    "xmeas_18",
+    "xmeas_19",
+    "xmeas_20",
+    "xmeas_21",
+    "xmeas_22",
+    "xmeas_23",
+    "xmeas_24",
+    "xmeas_25",
+    "xmeas_26",
+    "xmeas_27",
+    "xmeas_28",
+    "xmeas_29",
+    "xmeas_30",
+    "xmeas_31",
+    "xmeas_32",
+    "xmeas_33",
+    "xmeas_34",
+    "xmeas_35",
+    "xmeas_36",
+    "xmeas_37",
+    "xmeas_38",
+    "xmeas_39",
+    "xmeas_40",
+    "xmeas_41",
+    "xmv_1",
+    "xmv_2",
+    "xmv_3",
+    "xmv_4",
+    "xmv_5",
+    "xmv_6",
+    "xmv_7",
+    "xmv_8",
+    "xmv_9",
+    "xmv_10",
+    "xmv_11"
+  ],
+  "train": {
+    "shape": [
+      8400,
+      100,
+      52
+    ],
+    "samples": [
+      1,
+      100
+    ],
+    "x_hash": "6c41b1a5867f209579fa750c4a7096c1f350cfd247ebdb7c83cd1efcbee48aca"
+  },
+  "val": {
+    "shape": [
+      2100,
+      100,
+      52
+    ],
+    "samples": [
+      1,
+      100
+    ],
+    "x_hash": "9bd85d77a5d03e31ec1c387da808f14190e57afa471f9e4c0de052b80d7517ec"
+  },
+  "test": {
+    "shape": [
+      10500,
+      100,
+      52
+    ],
+    "samples": [
+      141,
+      240
+    ],
+    "x_hash": "aaf49cd4bee703f53a163a74757ba2b876bee4cf0907659dc982f67077ed4ce1"
+  }
+}
