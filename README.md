@@ -2,6 +2,22 @@
 
 张龙　2024040280　智能2401　北京化工大学机器学习实验
 
+## 获取完整实验
+
+直接阅读 [PDF 报告](TE_Report.pdf) 或下载 [Word 报告](TE_Report.docx)。[v1.0.0 发布页](https://github.com/Ciallo-zl/te-early-fault-diagnosis/releases/tag/v1.0.0) 提供两份压缩包。TE-coursework.zip 是可以直接解压复核的作业包，TE-original-parquet.zip 为预处理前的完整原始四表。两份压缩包的文件指纹见 [归档清单](ARCHIVES.sha256)。
+
+通过 Git 获取仓库时，三个 NPZ 数据文件使用 Git LFS。网页自动生成的源码 ZIP 可能只包含数据指针。需要脱离 Git 使用时，可下载发布页的 TE-coursework.zip。
+
+```text
+git lfs install
+git clone https://github.com/Ciallo-zl/te-early-fault-diagnosis.git
+cd te-early-fault-diagnosis
+git lfs pull
+python run.py verify
+```
+
+![观测时长对分类准确率及错误来源的影响](figures/01_error.png)
+
 先看 `TE_Report.docx` 或同名 PDF。报告第 2、3 节覆盖经典分类和无监督学习，第 3 至 8 节包含深度方法、消融、误差分析和延迟决策。所有实验使用 TE 工况分类。图中时间为故障注入后的观测时长。
 
 ## 从已保存的结果复核
