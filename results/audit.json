@@ -1,0 +1,17 @@
+{
+  "train": {
+    "groups": 400,
+    "unique_pre": 400,
+    "n": 8400
+  },
+  "val": {
+    "groups": 100,
+    "unique_pre": 100,
+    "n": 2100
+  },
+  "test": {
+    "groups": 500,
+    "unique_pre": 500,
+    "n": 10500
+  }
+}
