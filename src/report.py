@@ -11,7 +11,7 @@ doc=Document();sec=doc.sections[0]
 sec.page_width=Cm(21);sec.page_height=Cm(29.7)
 sec.left_margin=sec.right_margin=Cm(2.12);sec.top_margin=Cm(2.05);sec.bottom_margin=Cm(2.05)
 sec.header_distance=Cm(1.03);sec.footer_distance=Cm(1.05)
-navy='153751';teal='00756F';ink='1F2934';gray='465E71'
+navy='153751';black='000000';ink='1F2934';gray='465E71'
 def fmt(r,size=11.5,b=False,color=ink,cn=None,font='Times New Roman'):
     r.font.name=font;r.font.size=Pt(size);r.bold=b;r.font.color.rgb=RGBColor.from_string(color)
     r._element.get_or_add_rPr().rFonts.set(qn('w:eastAsia'),cn or ('微软雅黑' if b else '宋体'))
@@ -29,17 +29,13 @@ for name in ('Normal','Heading 1','Heading 2','Title','Caption'):
     for k in list(r.attrib):
         if 'theme' in k.lower():del r.attrib[k]
     for k in s.element.xpath('./w:pPr/w:pBdr'):k.getparent().remove(k)
-head=sec.header.paragraphs[0];head.style='Normal'
-head.paragraph_format.tab_stops.add_tab_stop(Cm(16.7),2)
-fmt(head.add_run('北京化工大学    机器学习实验课程报告'),9,True,navy)
-fmt(head.add_run('\tTENNESSEE EASTMAN     /     FAULT DIAGNOSIS'),8.5,True,teal)
 foot=sec.footer.paragraphs[0];foot.style='Normal';foot.paragraph_format.tab_stops.add_tab_stop(Cm(16.7),2)
 fmt(foot.add_run('张龙    2024040280    智能2401'),9,False,gray)
 fmt(foot.add_run('\t'),9);el=O('w:fldSimple');el.set(qn('w:instr'),'PAGE');foot._p.append(el)
 def section(label):
     p=para(label,16,True,navy,29,9,0,'Heading 1')
     p.paragraph_format.page_break_before=True
-def sub(label):para(label,12.5,True,teal,22,4,0,'Heading 2',5)
+def sub(label):para(label,12.5,True,black,22,4,0,'Heading 2',5)
 def note(txt):para(txt,10,False,gray,15,5,0)
 def eq(txt):para(txt,12,True,navy,20,6,1)
 def cap(txt):para(txt,10,True,navy,16,5,1,'Caption')
@@ -63,7 +59,7 @@ def tab(header,rows,widths,highlight=(),left=(0,),fs=10.5):
     return t
 def link(p,txt,url):
     h=O('w:hyperlink');h.set(qn('r:id'),p.part.relate_to(url,RT.HYPERLINK,is_external=True))
-    r=fmt(p.add_run(txt),10.5,False,teal);h.append(r._r);p._p.append(h)
+    r=fmt(p.add_run(txt),10.5,False,black);h.append(r._r);p._p.append(h)
 def ref(txt,title,url,suffix):
     p=para(txt,10.5,False,ink,16,6,0)
     link(p,title,url);fmt(p.add_run(suffix),10.5)
